@@ -1,8 +1,7 @@
 streamlit
-tensorflow==2.15.0
-keras==2.15.0
-numpy
+tensorflow
 pillow
+numpy
 pandas
-fpdf2
-matplotlib
+fpdf
+gdown
